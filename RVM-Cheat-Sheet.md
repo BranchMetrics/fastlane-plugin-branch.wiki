@@ -27,7 +27,7 @@ Note the initial backslash, recommended to avoid shell aliases (but not necessar
 
 # Setup autolibs (optional)
 
-RVM will install any required native dependencies when installing Ruby. It will usually prompt for a `sudo` password if it must make any updates. Some operating systems (e.g. OS X) offer different methods of obtaining native dependencies. By default, on OS X, RVM will use Homebrew to install dependencies if it is available. If you would rather use MacPorts, e.g.,:
+RVM will install any required native dependencies when installing Ruby. It may prompt for a `sudo` password if it must make any updates. Some operating systems (e.g. OS X) offer different methods of obtaining native dependencies. By default, on OS X, RVM will use Homebrew to install dependencies if it is available. If you would rather use MacPorts, e.g.,:
 
 ```bash
 rvm autolibs macports
