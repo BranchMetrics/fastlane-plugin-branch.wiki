@@ -4,6 +4,11 @@ This is a list of common commands used to install, maintain and work with RVM. S
 
 See https://rvm.io for more information on RVM.
 
+# Prerequisite
+
+A functional development environment is required, with standard compilers and other build tools.
+On OS X, this means you have to install Xcode and the associated command-line build tools.
+
 # Setup GPG key (required if GPG is installed)
 
 This is a one-time preparation step. RVM must verify its signature if GPG is available. Skip this if `which gpg2` returns nothing on a Mac.
