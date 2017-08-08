@@ -1,0 +1,140 @@
+This is a list of common commands used to install, maintain and work with RVM. Some examples are specific to OS X. Most are universal.
+
+See https://rvm.io for more information on RVM.
+
+# Setup GPG key (required if GPG is installed)
+
+This is a one-time preparation step. RVM must verify its signature if GPG is available. Skip this if `which gpg2` returns nothing on a Mac.
+
+OS X:
+```bash
+gpg2 --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
+```
+
+# Install RVM
+
+```bash
+\curl -sSL https://get.rvm.io | bash
+```
+
+Note the initial backslash, recommended to avoid shell aliases (but not necessarily required). This command modifies your shell initialization files. RVM is a shell extension. These modifications allow it to be automatically loaded. If it's not automatically loaded (in a script, e.g.), load it with:
+
+```bash
+. ~/.rvm/scripts/rvm
+```
+
+# Setup autolibs (optional)
+
+RVM will install any required native dependencies when installing Ruby. It will usually prompt for a `sudo` password if it must make any updates. Some operating systems (e.g. OS X) offer different methods of obtaining native dependencies. By default, on OS X, RVM will use Homebrew to install dependencies if it is available. If you would rather use MacPorts, e.g.,:
+
+```bash
+rvm autolibs macports
+```
+
+See https://rvm.io/rvm/autolibs for a full list of `autolibs` options.
+
+# Update RVM
+
+```bash
+rvm get master
+```
+
+or
+
+```bash
+rvm get head
+```
+
+These commands are the same.
+
+# Install a specific Ruby
+
+```bash
+rvm install ruby-2.4.1
+```
+
+or
+
+```bash
+rvm install 2.4.1
+```
+
+# List installed Rubies
+
+```bash
+[jdee@Jimmy-Dees-MacBookPro ~]$ rvm list
+
+rvm rubies
+
+   ruby-2.0.0-p648 [ x86_64 ]
+   ruby-2.2.0 [ x86_64 ]
+   ruby-2.2.6 [ x86_64 ]
+   ruby-2.3.3 [ x86_64 ]
+   ruby-2.3.4 [ x86_64 ]
+   ruby-2.4.0 [ x86_64 ]
+ * ruby-2.4.1 [ x86_64 ]
+
+# => - current
+# =* - current && default
+#  * - default
+```
+
+# Choose the default Ruby
+
+```bash
+rvm use 2.4.1 --default
+```
+
+# Choose the current Ruby to use
+
+```bash
+rvm use 2.4.1
+```
+
+```bash
+rvm use ruby-2.4.1
+```
+
+```bash
+rvm use ruby # Uses the latest available release, which may have to be installed first
+```
+
+```bash
+rvm use default # Uses whatever you set as the default
+```
+
+# Use the system Ruby
+
+```bash
+rvm use system
+```
+
+```bash
+rvm system
+```
+
+# Uninstall a Ruby
+
+```bash
+rvm uninstall 2.4.1 # Retains sources
+```
+
+```bash
+rvm remove 2.4.1 # Removes sources
+```
+
+# Remove RVM entirely
+
+```bash
+rvm implode
+```
+
+# Using gems and the Bundler
+
+RVM installs everything by default to a writable location under `~/.rvm`. Do not use `sudo` when installing gems. It is not necessary and can lead to permission problems if used.
+
+```bash
+gem install bundler
+```
+
+Now the `bundle` command is available in your path under `~/.rvm`.
