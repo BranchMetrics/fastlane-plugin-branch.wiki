@@ -131,12 +131,25 @@ rvm remove 2.4.1 # Removes sources
 rvm implode
 ```
 
-# Using gems and the Bundler
+# Using RubyGems and the Bundler
 
 RVM installs everything by default to a writable location under `~/.rvm`. Do not use `sudo` when installing gems. It is not necessary and can lead to permission problems if used.
+
+## Installing gems
 
 ```bash
 gem install bundler
 ```
 
-Now the `bundle` command is available in your path under `~/.rvm`.
+Now the `bundle` command is available in your path under `~/.rvm`. This will also work, e.g., with
+the `fastlane` gem: `gem install fastlane`, and the `fastlane` command is in your `PATH` under
+`~/.rvm`. This will usually work quite well, but you'll be better off using `bundle exec` when running
+Fastlane with plugins.
+
+## Updating RubyGems
+
+```bash
+gem update --system
+```
+
+This updates the `gem` command itself. Again, don't use `sudo` here.
