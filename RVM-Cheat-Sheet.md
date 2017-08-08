@@ -1,3 +1,5 @@
+The Ruby environment is notoriously error prone. This has been known to cause problems for some Fastlane actions when using the system Ruby on OS X in particular. (Apple ships Ruby 2.0, which was [deprecated in February 2016](https://www.ruby-lang.org/en/news/2016/02/24/support-plan-of-ruby-2-0-0-and-2-1/).) It is recommended to use [RVM](https://rvm.io) or [rbenv](http://rbenv.org) to manage your Ruby environment and work with a more current Ruby (e.g. 2.4.1).
+
 This is a list of common commands used to install, maintain and work with RVM. Some examples are specific to OS X. Most are universal.
 
 See https://rvm.io for more information on RVM.
