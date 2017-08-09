@@ -151,6 +151,20 @@ the `fastlane` gem: `gem install fastlane`, and the `fastlane` command is in you
 `~/.rvm`. This will usually work quite well, but you'll be better off using `bundle exec` when running
 Fastlane with plugins.
 
+## Updating gems
+
+```bash
+gem update # Updates all installed gems
+```
+
+```bash
+gem update bundler # Updates the bundler gem.
+```
+
+```bash
+gem install bundler # Updates a gem that's already installed
+```
+
 ## Updating RubyGems
 
 ```bash
