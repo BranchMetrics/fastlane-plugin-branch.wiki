@@ -54,6 +54,20 @@ rvm get head
 
 These commands are the same.
 
+# Reload RVM
+
+```bash
+rvm reload
+```
+
+RVM automatically reloads when updated. Use this command in other shell windows after updating.
+
+# Show all available Rubies
+
+```bash
+rvm list known
+```
+
 # Install a specific Ruby
 
 ```bash
