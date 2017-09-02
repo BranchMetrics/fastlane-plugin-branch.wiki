@@ -42,12 +42,4 @@ build releases. It may not be the most convenient way to start in other cases.
 
 5. Run `bundle exec fastlane add_plugin branch`. This modifies the `Gemfile`, `Gemfile.lock` and `fastlane/Pluginfile` in the repo. All plugins in your `Pluginfile` are now available.
 
-6. (optional) Set up a `Branchfile` for your project either in the repo root or the `fastlane`
-subdirectory.
-
-    ```bash
-    cp /path/to/fastlane-plugin-branch/Branchfile /path/to/myapp/fastlane
-    ```
-
-    This is an alternative to passing parameters in the `Fastfile`. Modify the parameters in the
-    `Branchfile` to the appropriate values for your app.
+6. Edit the `fastlane/Branchfile` for your project to use the appropriate Branch parameters.
